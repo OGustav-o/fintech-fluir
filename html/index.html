@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluir Fintech - Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="..//css/style.css">
+</head>
+<body>
+
+    <div class="d-flex" id="wrapper">
+        <div class="bg-white border-end" id="sidebar-wrapper">
+            <div class="sidebar-heading text-center py-4 primary-text fs-4 fw-bold text-uppercase border-bottom">
+                <img src="..//assets/images/logo.png" alt="Fluir Logo" class="img-fluid mb-2" style="max-height: 50px;">
+                <br>FLUIR
+            </div>
+            <div class="list-group list-group-flush my-3">
+                <a href="#" class="list-group-item list-group-item-action bg-transparent second-text active">
+                    <i class="bi bi-speedometer2 me-2"></i>Dashboard
+                </a>
+                <a href="#" class="list-group-item list-group-item-action bg-transparent second-text fw-bold">
+                    <i class="bi bi-wallet2 me-2"></i>Minhas Contas
+                </a>
+                <a href="#" class="list-group-item list-group-item-action bg-transparent second-text fw-bold">
+                    <i class="bi bi-arrow-left-right me-2"></i>Transações
+                </a>
+                <a href="#" class="list-group-item list-group-item-action bg-transparent second-text fw-bold">
+                    <i class="bi bi-graph-up me-2"></i>Relatórios
+                </a>
+                <a href="#" class="list-group-item list-group-item-action bg-transparent text-danger fw-bold mt-5">
+                    <i class="bi bi-box-arrow-left me-2"></i>Sair
+                </a>
+            </div>
+        </div>
+        <div id="page-content-wrapper">
+            <nav class="navbar navbar-expand-lg navbar-light bg-transparent py-4 px-4">
+                <div class="d-flex align-items-center">
+                    <i class="bi bi-list fs-3 me-3" id="menu-toggle"></i>
+                    <h2 class="fs-2 m-0 text-dark-blue">Visão Geral</h2>
+                </div>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle second-text fw-bold" href="#" id="navbarDropdown"
+                                role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-person-circle me-2"></i>Estudante
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="#">Perfil</a></li>
+                                <li><a class="dropdown-item" href="#">Configurações</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="container-fluid px-4">
+                <div class="row g-3 my-2">
+                    <div class="col-md-4">
+                        <div class="p-3 bg-white shadow-sm d-flex justify-content-around align-items-center rounded card-fluir">
+                            <div>
+                                <p class="fs-6 text-muted mb-0">Saldo Atual</p>
+                                <h3 class="fs-4 fw-bold text-dark-blue">R$ 5.230,00</h3>
+                            </div>
+                            <i class="bi bi-currency-dollar fs-1 primary-color border rounded-full secondary-bg p-3"></i>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="p-3 bg-white shadow-sm d-flex justify-content-around align-items-center rounded card-fluir">
+                            <div>
+                                <p class="fs-6 text-muted mb-0">Receitas (Mês)</p>
+                                <h3 class="fs-4 fw-bold text-success">+ R$ 3.500,00</h3>
+                            </div>
+                            <i class="bi bi-graph-up-arrow fs-1 text-success border rounded-full p-3 bg-light"></i>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="p-3 bg-white shadow-sm d-flex justify-content-around align-items-center rounded card-fluir">
+                            <div>
+                                <p class="fs-6 text-muted mb-0">Despesas (Mês)</p>
+                                <h3 class="fs-4 fw-bold text-danger">- R$ 1.250,00</h3>
+                            </div>
+                            <i class="bi bi-graph-down-arrow fs-1 text-danger border rounded-full p-3 bg-light"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row my-5">
+                    <h3 class="fs-4 mb-3 text-dark-blue">Últimas Transações</h3>
+                    <div class="col">
+                        <div class="table-responsive bg-white rounded shadow-sm">
+                            <table class="table table-hover mb-0">
+                                <thead class="fluir-table-head">
+                                    <tr>
+                                        <th scope="col" width="50">#</th>
+                                        <th scope="col">Descrição</th>
+                                        <th scope="col">Categoria</th>
+                                        <th scope="col">Data</th>
+                                        <th scope="col">Valor</th>
+                                        <th scope="col">Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th scope="row">1</th>
+                                        <td>Salário Mensal</td>
+                                        <td>Receita</td>
+                                        <td>05/10/2025</td>
+                                        <td class="text-success">+ R$ 3.500,00</td>
+                                        <td><span class="badge bg-success">Confirmado</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">2</th>
+                                        <td>Supermercado Extra</td>
+                                        <td>Alimentação</td>
+                                        <td>06/10/2025</td>
+                                        <td class="text-danger">- R$ 450,00</td>
+                                        <td><span class="badge bg-secondary">Pendente</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">3</th>
+                                        <td>Netflix</td>
+                                        <td>Lazer</td>
+                                        <td>07/10/2025</td>
+                                        <td class="text-danger">- R$ 55,90</td>
+                                        <td><span class="badge bg-success">Pago</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">4</th>
+                                        <td>Freela Design</td>
+                                        <td>Extra</td>
+                                        <td>08/10/2025</td>
+                                        <td class="text-success">+ R$ 800,00</td>
+                                        <td><span class="badge bg-success">Recebido</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        var el = document.getElementById("wrapper");
+        var toggleButton = document.getElementById("menu-toggle");
+
+        toggleButton.onclick = function () {
+            el.classList.toggle("toggled");
+        };
+    </script>
+</body>
+</html>

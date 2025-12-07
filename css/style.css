@@ -1,0 +1,114 @@
+:root {
+    /* Paleta baseada na Logo da Fluir */
+    --main-bg-color: #009dff; /* Azul Ciano Vibrante */
+    --main-text-color: #009dff;
+    --second-text-color: #0e2e50; /* Azul Marinho Escuro */
+    --second-bg-color: #edf2f7; /* Cinza muito claro para o fundo */
+}
+
+body {
+    background-color: var(--second-bg-color);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Sidebar */
+#wrapper {
+    overflow-x: hidden;
+    background-color: var(--second-bg-color);
+}
+
+#sidebar-wrapper {
+    min-height: 100vh;
+    margin-left: -15rem;
+    transition: margin 0.25s ease-out;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+}
+
+#sidebar-wrapper .sidebar-heading {
+    padding: 0.875rem 1.25rem;
+    font-size: 1.2rem;
+    color: var(--second-text-color);
+}
+
+#sidebar-wrapper .list-group {
+    width: 15rem;
+}
+
+#page-content-wrapper {
+    min-width: 100vw;
+}
+
+/* Toggle do Menu */
+#wrapper.toggled #sidebar-wrapper {
+    margin-left: 0;
+}
+
+#menu-toggle {
+    cursor: pointer;
+    color: var(--second-text-color);
+}
+
+/* Tipografia e Cores */
+.primary-text {
+    color: var(--main-text-color);
+}
+
+.second-text {
+    color: var(--second-text-color);
+}
+
+.text-dark-blue {
+    color: var(--second-text-color);
+}
+
+.primary-color {
+    color: var(--main-text-color);
+}
+
+/* Estilo dos Cards */
+.card-fluir {
+    border-radius: 15px;
+    border: none;
+    transition: transform 0.3s;
+}
+
+.card-fluir:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+}
+
+/* Estilo da Tabela */
+.fluir-table-head {
+    background-color: var(--second-text-color);
+    color: white;
+}
+
+/* Links Ativos no Menu */
+.list-group-item {
+    border: none;
+    padding: 20px 30px;
+}
+
+.list-group-item.active {
+    background-color: transparent;
+    color: var(--main-text-color);
+    font-weight: bold;
+    border-right: 4px solid var(--main-text-color);
+}
+
+/* Responsividade */
+@media (min-width: 768px) {
+    #sidebar-wrapper {
+        margin-left: 0;
+    }
+
+    #page-content-wrapper {
+        min-width: 0;
+        width: 100%;
+    }
+
+    #wrapper.toggled #sidebar-wrapper {
+        margin-left: -15rem;
+    }
+}
